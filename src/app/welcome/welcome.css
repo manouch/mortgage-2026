@@ -1,0 +1,36 @@
+
+:host {
+  display: block;
+  height: 100vh;
+  width: 100%;
+  background-color: #050561;
+  color: white;
+  overflow-x: hidden;
+}
+
+.container {
+  display: flex;
+}
+
+.left {
+  flex: 2;
+}
+
+.right {
+  flex: 1;
+}
+
+.carousel-welcome-content {
+  padding: 30px 60px;
+  padding-right: 15%;
+  padding-left: 15%;
+}
+
+.login-content{
+  margin: 20px;
+}
+
+
+
+
+
