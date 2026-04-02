@@ -4,3 +4,16 @@
 body {
   font-family: 'Roboto', sans-serif;
 }
+
+/* Apply border-box everywhere */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Remove default spacing */
+html, body {
+  height: 100%;
+  margin: 0;
+}
