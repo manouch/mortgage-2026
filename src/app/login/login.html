@@ -7,9 +7,38 @@
       If you have not logged in on this website before, please click on Register Your Account to get
       started.
     </p>
-    <hr>
+    <hr />
     <p class="subtitles">Let's get started.</p>
     <p class="paragraph-welcome">Log in to access your account.</p>
     <small>* indicates a required field</small>
+
+    <form [formGroup]="loginForm" (ngSubmit)="onLogin()" class="login-container">
+      <mat-form-field appearance="outline" class="full-width">
+        <mat-label>Username</mat-label>
+        <input matInput formControlName="username" required />
+        <mat-error *ngIf="loginForm.get('username')?.hasError('required')">
+          Username is required
+        </mat-error>
+      </mat-form-field>
+      <br>
+
+      <mat-form-field appearance="outline" class="full-width">
+        <mat-label>Password</mat-label>
+        <input matInput type="password" formControlName="password" required />
+        <mat-error *ngIf="loginForm.get('password')?.hasError('required')">
+          Password is required
+        </mat-error>
+      </mat-form-field>
+
+      <button
+        mat-raised-button
+        color="primary"
+        class="full-width rectangle-btn "
+        type="submit"
+        matButton="filled"
+      >
+        LOG IN
+      </button>
+    </form>
   </div>
 </div>
